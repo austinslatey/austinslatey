@@ -9,7 +9,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/austin-slater-1141b8225/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://austinslateys-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Portfolio" /></a>
-  <a href="mailto:austinslater58@gmail.com"><img src="https://img.shields.io/badge/Email-austinslater58%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Austin Slater" /></a>
   <a href="https://github.com/austinslatey"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
@@ -32,49 +31,23 @@ I care about architecture that balances technical debt with delivery speed, clea
 
 ---
 
-## Experience
-
-### CTO & Sr. Software Developer · Wealthy Mind
-**April 2026 – Present · Remote**
-
-Sole author of **wealthymind.org**, a custom e-commerce platform on the MERN stack.
-
-- Partner with the owner on business strategy and architectural decisions that balance technical debt and velocity
-- Built a custom admin dashboard for products, inventory, orders, and return authorizations
-- Implemented analytics, data tracking, and editable SEO tools for administrators
-- Developed a CMS with authentication and admin-gated authorization for content publishing
-- Integrated **Stripe** for payments and **Shippo** for shipping initiation
-- Architected a shippable SaaS product modeled after Shopify, targeting a defined audience pending terms and service agreements
-- Maintain CI, testing, and deployment pipelines for reliable delivery
-
-### Website & Online Sales Admin · Waldoch Crafts
-**June 2025 – Present · Forest Lake, MN**
-
-- Built custom vehicle builder forms that generate detailed quotes in real time
-- Developed quote inquiry forms with API integration to transmit and store data across CRM and ERP systems
-- Wrote **NetSuite** scripts (**SuiteScript / Restlets**) to automate workflows and data synchronization
-- Created vendor-specific promotional assets in Shopify with **Liquid** templates and custom styling
-- Maintain and update [waldoch.com](https://waldoch.com) and [waldochcustoms.com](https://waldochcustoms.com)
-
-### Earlier roles
-
-- **Sr. Shopify Developer · Dekstech** (March 2026 – May 2026, Remote) — Developed, customized, and maintained Shopify and Shopify Plus storefronts, including responsive themes, third-party app integrations, and production troubleshooting.
-- **Web Development Teaching Assistant · EdX** (December 2022 – March 2025, Remote) — Mentored collegiate full-stack bootcamp students across the United States and UK-funded programs through project guidance, code reviews, and capstone planning.
-
----
-
-## Education & Certifications
-
-| Program | Credential | Completed |
-| :--- | :--- | :--- |
-| **Harvard University Online** | CS50's Introduction to Artificial Intelligence with Python (CS50AI) | July 2024 |
-| **Harvard University Online** | CS50's Introduction to Programming with Python (CS50P) | March 2024 |
-| **Harvard University Online** | CS50's Introduction to Computer Science (CS50x) | July 2023 |
-| **University of Minnesota** | Full-Stack Bootcamp Certificate | May 2022 |
+## GitHub Activity
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Harvard-CS50x%20%7C%20CS50P%20%7C%20CS50AI-A51C30?style=for-the-badge" alt="Harvard CS50x, CS50P, and CS50AI" />
-  <img src="https://img.shields.io/badge/UMN-Full--Stack%20Bootcamp-7A0019?style=for-the-badge" alt="University of Minnesota Full-Stack Bootcamp" />
+  <img src="https://github-readme-stats.vercel.app/api?username=austinslatey&theme=tokyonight&hide_border=true&show_icons=true&count_private=true" alt="Austin Slater GitHub stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=austinslatey&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Austin Slater top languages" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=austinslatey&theme=tokyonight&hide_border=true" alt="Austin Slater GitHub streak stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=austinslatey&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Austin Slater contribution activity graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=austinslatey&theme=tokyonight" alt="Austin Slater GitHub profile details" />
 </p>
 
 ---
@@ -119,27 +92,6 @@ Sole author of **wealthymind.org**, a custom e-commerce platform on the MERN sta
 
 ---
 
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=austinslatey&theme=tokyonight&hide_border=true&show_icons=true&count_private=true" alt="Austin Slater GitHub stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=austinslatey&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Austin Slater top languages" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=austinslatey&theme=tokyonight&hide_border=true" alt="Austin Slater GitHub streak stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=austinslatey&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Austin Slater contribution activity graph" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=austinslatey&theme=tokyonight" alt="Austin Slater GitHub profile details" />
-</p>
-
----
-
 ## Connect
 
 I'm always open to interesting projects, collaborations, and conversations about full-stack product work.
@@ -147,7 +99,6 @@ I'm always open to interesting projects, collaborations, and conversations about
 <p align="center">
   <a href="https://www.linkedin.com/in/austin-slater-1141b8225/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://austinslateys-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Portfolio" /></a>
-  <a href="mailto:austinslater58@gmail.com"><img src="https://img.shields.io/badge/Email-austinslater58%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Austin Slater" /></a>
 </p>
 
 <p align="center">
